@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Layout</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .custom-btn-green {
+            background-color: #198754;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="img/logo_node_js.png" alt="Node JS Logo" height="45" class="d-inline-block align-text-top me-2" style="width: auto; object-fit: contain;">
+                <span class="fs-4 fw-bold">Información de la Página</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Acerca de</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="whatsappCarousel" class="carousel slide mb-5 shadow-sm" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#whatsappCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#whatsappCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#whatsappCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#whatsappCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#whatsappCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner" style="background-color: #2b2b2b;">
+            <div class="carousel-item active">
+                <img src="img/WhatsApp Image 2026-04-10 at 2.52.53 PM.jpeg" class="d-block mx-auto img-fluid" style="max-height: 500px; object-fit: contain;" alt="WhatsApp Image 1">
+            </div>
+            <div class="carousel-item">
+                <img src="img/WhatsApp Image 2026-04-10 at 2.52.55 PM.jpeg" class="d-block mx-auto img-fluid" style="max-height: 500px; object-fit: contain;" alt="WhatsApp Image 2">
+            </div>
+            <div class="carousel-item">
+                <img src="img/WhatsApp Image 2026-04-10 at 2.52.56 PM.jpeg" class="d-block mx-auto img-fluid" style="max-height: 500px; object-fit: contain;" alt="WhatsApp Image 3">
+            </div>
+            <div class="carousel-item">
+                <img src="img/WhatsApp Image 2026-04-10 at 2.52.57 PM.jpeg" class="d-block mx-auto img-fluid" style="max-height: 500px; object-fit: contain;" alt="WhatsApp Image 4">
+            </div>
+            <div class="carousel-item">
+                <img src="img/WhatsApp Image 2026-04-10 at 2.52.58 PM.jpeg" class="d-block mx-auto img-fluid" style="max-height: 500px; object-fit: contain;" alt="WhatsApp Image 5">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#whatsappCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#whatsappCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div class="container mb-5 mt-5 text-center text-md-start">
+        <h1 class="display-4 fw-bold">Hello, world!</h1>
+        <p class="lead text-muted">Ejemplo responsivo con mejor distribución en todas las pantallas.</p>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start mt-4">
+            <button class="btn btn-primary btn-lg px-4">Primary - Botón flex</button>
+            <button class="btn custom-btn-green btn-lg px-4">Guardar...</button>
+        </div>
+    </div>
+
+    <div class="container mb-5 bg-white p-4 p-md-5 rounded shadow-sm">
+        <h2 class="fw-bold mb-4" style="color: #800040;">Container en bootstrap</h2>
+        <p class="text-muted">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestiae laboriosam, atque nobis quod dolorum
+            harum explicabo, est laudantium hic quaerat, eaque, non ea. Nihil accusamus ut minima, dolorem pariatur
+            inventore.
+        </p>
+        <p class="text-muted">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+            ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+            nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum.
+        </p>
+        <p class="text-muted">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Velit esse, quam tenetur qui assumenda laboriosam
+            architecto natus laudantium corrupti ipsam. Animi itaque tempore modi nesciunt corporis quasi quia aliquam
+            maiores.
+        </p>
+    </div>
+
+    <hr class="my-5">
+
+    <div class="container-fluid px-4 px-md-5 mb-5">
+        <div class="bg-white p-4 p-md-5 rounded shadow-sm">
+            <h2 class="fw-bold mb-4" style="color: #800040;">Container 12 Grid - "container-fluid"</h2>
+        <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Molestiae laboriosam, atque nobis
+            quod dolorum harum explicabo, est laudantium hic quaerat, eaque, non ea. Nihil accusamus ut minima, dolorem
+            pariatur inventore.</p>
+        <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+            ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+            dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+            deserunt mollit anim id est laborum.</p>
+        <p class="text-muted mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Velit esse, quam tenetur qui
+            assumenda laboriosam architecto natus laudantium corrupti ipsam. Animi itaque tempore modi nesciunt corporis
+            quasi quia aliquam maiores.</p>
+
+        <div class="row g-4 mt-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <p class="p-3 bg-light rounded"><small><strong>Columna 1</strong> "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa
+                        perferendis vitae illo autem repellat harum dignissimos iste maiores vero mollitia corrupti
+                        eveniet quae laborum, fugiat asperiores laboriosam odio nobis reprehenderit"</small></p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <p class="p-3 bg-light rounded"><small><strong>Columna 2</strong> "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa
+                        perferendis vitae illo autem repellat harum dignissimos iste maiores vero mollitia corrupti
+                        eveniet quae laborum, fugiat asperiores laboriosam odio nobis reprehenderit"</small></p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <p class="p-3 bg-light rounded"><small><strong>Columna 3</strong> "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa
+                        perferendis vitae illo autem repellat harum dignissimos iste maiores vero mollitia corrupti
+                        eveniet quae laborum, fugiat asperiores laboriosam odio nobis reprehenderit"</small></p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <p class="p-3 bg-light rounded"><small><strong>Columna 4</strong> "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa
+                        perferendis vitae illo autem repellat harum dignissimos iste maiores vero mollitia corrupti
+                        eveniet quae laborum, fugiat asperiores laboriosam odio nobis reprehenderit"</small></p>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="container-fluid px-4 px-md-5 mt-5 mb-5">
+        <div class="row g-4 bg-white p-4 p-md-5 rounded shadow-sm">
+            <div class="col-12 col-md-4">
+                <p class="p-3 border rounded shadow-sm h-100"><strong>Columna 1 (1/3):</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                    eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <p class="p-3 border rounded shadow-sm h-100"><strong>Columna 2 (1/3):</strong> Duis aute irure dolor in reprehenderit in voluptate velit esse
+                    cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+                    culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <p class="p-3 border rounded shadow-sm h-100"><strong>Columna 3 (1/3):</strong> At vero eos et accusamus et iusto odio dignissimos ducimus qui
+                    blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi
+                    sint occaecati cupiditate non provident.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
